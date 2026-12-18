@@ -1,0 +1,8 @@
+draw-root
+draw-triangle
+input-probe
+run-tests.sh
+x11-info
+xdpyinfo
+lx --background /bin/bash /usr/bin/startX
+lx /bin/sh /usr/bin/xorg-tests/run-tests.sh

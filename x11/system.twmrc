@@ -1,0 +1,12 @@
+NoTitle { "xclock" "xload" }
+Button1 = : root : f.menu "defops"
+Button2 = : root : f.menu "defops"
+Button3 = : root : f.menu "defops"
+
+menu "defops"
+{
+    "CoreXNT"       f.title
+    "Refresh"       f.refresh
+    "Restart twm"   f.restart
+    "Exit twm"      f.quit
+}

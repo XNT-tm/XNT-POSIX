@@ -1,0 +1,7 @@
+# Locally generated POSIX runtime and package assets.
+sysroot/
+*.tar.gz
+
+# Host-specific binaries staged for local Xorg/DirectFB runs.
+directfb/toolchain-libs/libbfd-*.so
+x11/modules/*.so
